@@ -1,102 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vyrecreative.vercel.app/</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
   <url>
-    <loc>https://vyrecreative.vercel.app/?market=en-AU</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://vyrecreative.vercel.app/en-au/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
   <url>
-    <loc>https://vyrecreative.vercel.app/?market=en-GB</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://vyrecreative.vercel.app/en-gb/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
   <url>
-    <loc>https://vyrecreative.vercel.app/?market=en-CA</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://vyrecreative.vercel.app/en-ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
   <url>
-    <loc>https://vyrecreative.vercel.app/?market=en-IE</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://vyrecreative.vercel.app/en-ie/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
   <url>
-    <loc>https://vyrecreative.vercel.app/?market=en-NZ</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://vyrecreative.vercel.app/en-nz/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
   <url>
-    <loc>https://vyrecreative.vercel.app/?market=en-SG</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/?market=en-AU"/>
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/?market=en-GB"/>
-    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/?market=en-CA"/>
-    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/?market=en-IE"/>
-    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/?market=en-NZ"/>
-    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/?market=en-SG"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/"/>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://vyrecreative.vercel.app/en-sg/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://vyrecreative.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://vyrecreative.vercel.app/en-au/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://vyrecreative.vercel.app/en-gb/" />
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://vyrecreative.vercel.app/en-ca/" />
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://vyrecreative.vercel.app/en-ie/" />
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://vyrecreative.vercel.app/en-nz/" />
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://vyrecreative.vercel.app/en-sg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vyrecreative.vercel.app/" />
   </url>
 </urlset>

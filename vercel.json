@@ -1,55 +1,97 @@
 {
-  "headers": [
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node scripts/build-public.mjs",
+  "outputDirectory": "dist",
+  "routes": [
     {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "DENY"
-        },
-        {
-          "key": "Strict-Transport-Security",
-          "value": "max-age=63072000; includeSubDomains; preload"
-        },
-        {
-          "key": "Cross-Origin-Opener-Policy",
-          "value": "same-origin"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "Permissions-Policy",
-          "value": "camera=(), microphone=(), geolocation=(), payment=()"
-        },
-        {
-          "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://vyrecreative.vercel.app; connect-src 'self' https://api.frankfurter.dev; object-src 'none'; worker-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
-        }
-      ]
+      "src": "^/.*$",
+      "headers": {
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; script-src-attr 'none'; style-src 'self'; style-src-attr 'none'; img-src 'self'; font-src 'self'; connect-src 'self' https://api.frankfurter.dev; manifest-src 'self'; object-src 'none'; worker-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
+        "Strict-Transport-Security": "max-age=63072000; includeSubDomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Cross-Origin-Opener-Policy": "same-origin",
+        "Cross-Origin-Resource-Policy": "same-origin",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+      },
+      "continue": true
     },
     {
-      "source": "/assets/(.*)",
-      "headers": [
+      "src": "^/.*$",
+      "missing": [
         {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
+          "type": "host",
+          "value": "vyrecreative.vercel.app"
         }
-      ]
+      ],
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      },
+      "continue": true
     },
     {
-      "source": "/(vyre-logo-512.png|vyre-logo-192.png|vyre-logo-180.png|vyre-favicon-96.png|vyre-favicon-48.png|vyre-favicon-32.png|vyre-og.jpg)",
-      "headers": [
+      "src": "^/(?:blueprint|website-demo|api)(?:/.*)?$",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/api(?:/.*)?$",
+      "headers": {
+        "Cache-Control": "private, no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/(?:index(?:\\.html)?/?)?$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "has": [
         {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
+          "type": "query",
+          "key": "market"
         }
-      ]
+      ],
+      "dest": "/api/legacy-market"
+    },
+    {
+      "src": "^/(?:index(?:\\.html)?/?)?$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "has": [
+        {
+          "type": "query",
+          "key": "lang"
+        }
+      ],
+      "dest": "/api/legacy-market"
+    },
+    {
+      "src": "^/index(?:\\.html)?/?$",
+      "status": 308,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
+      "src": "^/(en-(?:au|ca|gb|ie|nz|sg)|blueprint|website-demo/(?:before|after))(?:/index(?:\\.html)?/?)?$",
+      "status": 308,
+      "headers": {
+        "Location": "/$1/"
+      }
+    },
+    {
+      "src": "^/(en-(?:au|ca|gb|ie|nz|sg)|blueprint|website-demo/(?:before|after))/$",
+      "dest": "/$1/index.html"
+    },
+    {
+      "handle": "filesystem"
     }
   ]
 }
