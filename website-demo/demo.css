@@ -124,3 +124,22 @@ nav a:hover, .sample-footer a:hover { text-decoration: underline; }
   .sample-footer > div { font-size: .74rem; column-gap: 10px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* The location joins the visible H1 in the SEO version of the same design. */
+.cafe-title-row h1.cafe-search-title {
+  max-width: 27ch;
+  font-size: clamp(2.65rem, 6.15vw, 6.2rem);
+  line-height: 1.02;
+  letter-spacing: -.025em;
+  white-space: normal;
+  text-wrap: balance;
+}
+.cafe-title-row h1.cafe-search-title > span {
+  display: inline-block;
+  max-width: 100%;
+  font-size: inherit;
+  vertical-align: baseline;
+}
+@media (max-width: 720px) {
+  .cafe-title-row h1.cafe-search-title { font-size: clamp(2rem, 8.3vw, 3.9rem); }
+}

@@ -1,0 +1,57 @@
+<section class="seo-study" id="website-seo" aria-labelledby="website-seo-title">
+  <header class="seo-study-head">
+    <div>
+      <h4 id="website-seo-title">Website <em>SEO.</em></h4>
+      <p class="seo-included">Included with Website Design</p>
+    </div>
+    <p class="seo-intro">For this fictional café, the new browser title points visitors to the menu and hours. The main heading brings Wren &amp; Sedge’s name and location together.</p>
+  </header>
+
+  <div class="seo-spread">
+    <figure class="seo-proof">
+      <figcaption><b>Before</b><span>Redesigned café page</span></figcaption>
+      <div class="seo-window">
+        <dl class="seo-title-field">
+          <dt>Browser title <code>&lt;title&gt;</code></dt>
+          <dd>{{beforeTitle}}</dd>
+        </dl>
+        <picture>
+          <source media="(max-width:600px)" srcset="/assets/seo-before-mobile.webp" width="780" height="952">
+          <img src="/assets/seo-before.webp" width="1440" height="836" loading="lazy" decoding="async" alt="Wren &amp; Sedge heads the cream masthead, with the location in a separate line of copy above the café photograph.">
+        </picture>
+        <dl class="seo-heading-field">
+          <dt>Visible page heading <code>&lt;h1&gt;</code></dt>
+          <dd>{{beforeHeading}}</dd>
+        </dl>
+      </div>
+      <a href="/website-demo/seo/before/" class="line-link">View original café page <i class="arrow" aria-hidden="true"></i></a>
+    </figure>
+
+    <figure class="seo-proof">
+      <figcaption><b>After</b><span>With on-page SEO</span></figcaption>
+      <div class="seo-window">
+        <dl class="seo-title-field">
+          <dt>Browser title <code>&lt;title&gt;</code></dt>
+          <dd>{{afterTitle}}</dd>
+        </dl>
+        <picture>
+          <source media="(max-width:600px)" srcset="/assets/seo-after-mobile.webp" width="780" height="988">
+          <img src="/assets/seo-after.webp" width="1440" height="836" loading="lazy" decoding="async" alt="The same café masthead and photograph with a main heading that names Wren &amp; Sedge and locates it by Sedge Green.">
+        </picture>
+        <dl class="seo-heading-field">
+          <dt>Visible page heading <code>&lt;h1&gt;</code></dt>
+          <dd>{{afterHeading}}</dd>
+        </dl>
+      </div>
+      <a href="/website-demo/seo/after/" class="line-link">View updated café page <i class="arrow" aria-hidden="true"></i></a>
+    </figure>
+  </div>
+  <details class="seo-markup">
+    <summary>Inspect the HTML <i class="plus" aria-hidden="true"></i></summary>
+    <div class="seo-source-pair">
+      <div><b>Before</b><pre><code>{{beforeHtml}}</code></pre></div>
+      <div><b>After</b><pre><code>{{afterHtml}}</code></pre></div>
+    </div>
+  </details>
+  <a class="seo-map-link" href="#local-rank-maps">Explore the local search rank maps <i class="arrow" aria-hidden="true"></i></a>
+</section>

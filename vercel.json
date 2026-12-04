@@ -80,14 +80,14 @@
       }
     },
     {
-      "src": "^/(en-(?:au|ca|gb|ie|nz|sg)|blueprint|website-demo/(?:before|after))(?:/index(?:\\.html)?/?)?$",
+      "src": "^/(en-(?:au|ca|gb|ie|nz|sg)|blueprint|website-demo/(?:seo/)?(?:before|after))(?:/index(?:\\.html)?/?)?$",
       "status": 308,
       "headers": {
         "Location": "/$1/"
       }
     },
     {
-      "src": "^/(en-(?:au|ca|gb|ie|nz|sg)|blueprint|website-demo/(?:before|after))/$",
+      "src": "^/(en-(?:au|ca|gb|ie|nz|sg)|blueprint|website-demo/(?:seo/)?(?:before|after))/$",
       "dest": "/$1/index.html"
     },
     {
