@@ -206,3 +206,50 @@ window.addEventListener('pageshow', event => {
 submit.disabled = false;
 form.removeAttribute('inert');
 form.hidden = false;
+
+// Website concepts remain ordinary linked articles without scripting.
+(() => {
+ const stage = document.querySelector('.folio-stage');
+ if (!stage) return;
+ const list = stage.querySelector('.folio-picks');
+ const tabs = [...list.querySelectorAll('button')];
+ const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+ const narrow = matchMedia('(max-width:970px)');
+ let current = 0;
+ function selectPortfolio(index, animate = true) {
+   const forward = index > current;
+   current = index;
+   tabs.forEach((tab, i) => {
+     tab.setAttribute('aria-selected', String(i === index));
+     tab.tabIndex = i === index ? 0 : -1;
+     panels[i].hidden = i !== index;
+   });
+   if (animate && !reduceMotion.matches && Element.prototype.animate) {
+     panels[index].querySelector('.folio-screen img').animate([
+       {clipPath: forward ? 'inset(0 92% 0 0)' : 'inset(0 0 0 92%)', transform:'scale(1.04)'},
+       {clipPath:'inset(0 0 0 0)',transform:'scale(1)'}
+     ], {duration:490,easing:'cubic-bezier(.16,1,.3,1)'});
+   }
+ }
+ list.setAttribute('role','tablist');
+ const orient = () => list.setAttribute('aria-orientation', narrow.matches ? 'horizontal' : 'vertical');
+ orient();
+ narrow.addEventListener('change',orient);
+ tabs.forEach((tab,i) => {
+   tab.setAttribute('role','tab');
+   panels[i].setAttribute('role','tabpanel');
+   panels[i].setAttribute('aria-labelledby',tab.id);
+   tab.addEventListener('click',() => { if (i !== current) selectPortfolio(i); });
+   tab.addEventListener('keydown', e => {
+     const keys = narrow.matches ? ['ArrowLeft','ArrowRight'] : ['ArrowUp','ArrowDown'];
+     const dest = {Home:0,End:tabs.length-1,[keys[0]]:(i+tabs.length-1)%tabs.length,[keys[1]]:(i+1)%tabs.length}[e.key];
+     if (!Number.isInteger(dest)) return;
+     e.preventDefault();
+     selectPortfolio(dest);
+     tabs[dest].focus();
+   });
+ });
+ selectPortfolio(0,false);
+ list.hidden=false;
+ stage.classList.add('ready');
+})();
